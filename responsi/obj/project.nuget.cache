@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "UEN8mhp0XZw=",
+  "dgSpecHash": "PpoYEEAM2Gc=",
   "success": true,
   "projectFilePath": "C:\\Users\\rakan\\source\\repos\\responsi\\responsi\\responsi.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\rakan\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\rakan\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.0\\microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\rakan\\.nuget\\packages\\npgsql\\8.0.7\\npgsql.8.0.7.nupkg.sha512"
+  ],
   "logs": []
 }
