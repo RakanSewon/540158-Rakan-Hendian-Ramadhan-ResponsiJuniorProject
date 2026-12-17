@@ -1,0 +1,8 @@
+C:\Users\rakan\source\repos\responsi\responsi\obj\Debug\net8.0-windows\responsi.csproj.AssemblyReference.cache
+C:\Users\rakan\source\repos\responsi\responsi\obj\Debug\net8.0-windows\responsi.Form1.resources
+C:\Users\rakan\source\repos\responsi\responsi\obj\Debug\net8.0-windows\responsi.csproj.GenerateResource.cache
+C:\Users\rakan\source\repos\responsi\responsi\obj\Debug\net8.0-windows\responsi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rakan\source\repos\responsi\responsi\obj\Debug\net8.0-windows\responsi.AssemblyInfoInputs.cache
+C:\Users\rakan\source\repos\responsi\responsi\obj\Debug\net8.0-windows\responsi.AssemblyInfo.cs
+C:\Users\rakan\source\repos\responsi\responsi\obj\Debug\net8.0-windows\responsi.csproj.CoreCompileInputs.cache
+C:\Users\rakan\source\repos\responsi\responsi\obj\Debug\net8.0-windows\responsi.sourcelink.json

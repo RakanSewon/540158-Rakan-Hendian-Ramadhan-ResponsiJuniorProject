@@ -49,7 +49,9 @@
             button3 = new Button();
             label12 = new Label();
             dataGridView1 = new DataGridView();
+            pictureBox1 = new PictureBox();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
             // label1
@@ -239,11 +241,22 @@
             dataGridView1.Size = new Size(520, 150);
             dataGridView1.TabIndex = 20;
             // 
+            // pictureBox1
+            // 
+            pictureBox1.ImageLocation = "my-logo.jfif";
+            pictureBox1.Location = new Point(48, 21);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(100, 50);
+            pictureBox1.TabIndex = 21;
+            pictureBox1.TabStop = false;
+            pictureBox1.Click += pictureBox1_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(671, 530);
+            Controls.Add(pictureBox1);
             Controls.Add(dataGridView1);
             Controls.Add(label12);
             Controls.Add(button3);
@@ -268,6 +281,7 @@
             Name = "Form1";
             Text = "Form1";
             ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -295,5 +309,6 @@
         private Button button3;
         private Label label12;
         private DataGridView dataGridView1;
+        private PictureBox pictureBox1;
     }
 }
